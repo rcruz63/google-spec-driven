@@ -1,0 +1,11 @@
+{
+  "spec-driven-commit": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": ".agents/hooks/commit-spec.sh",
+        "timeout": 30
+      }
+    ]
+  }
+}
